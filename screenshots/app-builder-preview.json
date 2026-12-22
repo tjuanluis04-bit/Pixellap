@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lienzo",
+      "hasCanvas": false,
+      "bodyTextLen": 909,
+      "bodyTextHash": "21876a41973ccd31603fb6e54a3878e2200747151df3fe18a86b7cd160bc7c23",
+      "bodyTextPrefix": "ESTUDIO Lienzo Tipografía, formas, fotos y trazos. MÁS QUE UN ED",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lienzo",
+      "hasCanvas": false,
+      "bodyTextLen": 909,
+      "bodyTextHash": "21876a41973ccd31603fb6e54a3878e2200747151df3fe18a86b7cd160bc7c23",
+      "bodyTextPrefix": "ESTUDIO Lienzo Tipografía, formas, fotos y trazos. MÁS QUE UN ED",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
